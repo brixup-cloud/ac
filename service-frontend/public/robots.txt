@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /cart
+Disallow: /checkout
+Disallow: /my-orders
+Disallow: /admin
+Disallow: /login
+
+Sitemap: https://srimurugaairconservice.in/sitemap.xml
